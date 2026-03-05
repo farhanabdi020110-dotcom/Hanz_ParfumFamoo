@@ -1,0 +1,366 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.banner {
+  height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=1200&q=60");
+  background-size: cover;
+  background-position: center;
+}
+
+.btn-red {
+  background-color: #8b0000;
+  color: white;
+}
+
+.btn-red:hover {
+  background-color: #5c0000;
+  color: white;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.main-color {
+  background-color: #1b5e20;
+}
+
+.fitur {
+  padding: 50px 20px;
+  background: #f4f4f4;
+}
+
+.fitur-card {
+  background: white;
+  padding: 40px 20px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.icon-circle {
+  width: 100px;
+  height: 100px;
+  background: #e60000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.icon-circle i {
+  font-size: 40px;
+  color: white;
+}
+
+.fitur-card h3 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.fitur-card p {
+  color: #666;
+  font-size: 16px;
+}
+}
+
+review-section {
+      background: linear-gradient(135deg, #7b1fa2, #4a148c);
+      color: green;
+    }
+
+    .review-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 15px;
+      padding: 25px;
+      position: relative;
+      transition: 0.3s ease;
+      height: 100%;
+    }
+
+.review-card:hover {
+  background: #0a58ca;
+  color: white;
+  transform: translateY(-5px);
+}
+
+    .quote {
+      font-size: 40px;
+      opacity: 0.2;
+      position: absolute;
+      top: 10px;
+      left: 20px;
+    }
+
+    .stars {
+      color: gold;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .review-card h6 {
+      font-weight: bold;
+      margin-top: 15px;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+/* Container */
+.reservasi-container {
+  width: 500px;
+  background: transparent;
+}
+
+/* Judul */
+.reservasi-container h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.reservasi-container p {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Tombol */
+.btn-reservasi {
+  width: 100%;
+  padding: 12px;
+  background-color: #f4b400;
+  border: none;
+  color: white;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-reservasi:hover {
+  background-color: #e0a800;
+}
+.subscribe-section {
+  background: #4a4a4a;
+  padding: 80px 20px;
+  color: white;
+}
+
+.social-icons {
+  margin: 40px 0;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 15px;
+  background: white;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons i {
+  font-size: 28px;
+  color: #4a4a4a;
+}
+
+.social-icons a:hover {
+  background: #c40000;
+}
+
+.social-icons a:hover i {
+  color: white;
+}
+
+/* Subscribe Form */
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: auto;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px 0 0 10px;
+}
+
+.subscribe-form button {
+  background: #c40000;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 0 10px 10px 0;
+}
+
+
+body .footer {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Footer */
+.footer {
+  background-color: #1f252b;
+  color: #cfd8dc;
+  padding: 50px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer h3 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer p,
+.footer a {
+  font-size: 14px;
+  color: #cfd8dc;
+  text-decoration: none;
+  line-height: 1.8;
+}
+
+.footer a:hover {
+  color: #f4b400;
+}
+
+/* Divider */
+.footer hr {
+  border: 0;
+  border-top: 1px solid #37474f;
+  margin: 30px 0 15px;
+}
+
+/* Copyright */
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #90a4ae;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 40px 0;
+}
+
+page-item {
+  margin: 0 5px;
+}
+
+page-link {
+  display: block;
+  padding: 40px 80px;
+  text-decoration: none;
+  color: #0d6efd;
+  border: 1px solid #0d6efd;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.page-link:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+.page-item.active .page-link {
+  background-color: #0d6efd;
+  color: white;
+  pointer-events: none;
+}
+
+.page-item.disabled .page-link {
+  color: #aaa;
+  border-color: #aaa;
+  pointer-events: none;
+}
+
+.testimony {
+    background-color: rgb(110, 110, 110);
+}
+
+.review-card {
+    background-color: rgba(199, 199, 199, 0.377);
+    border-radius: 15px;
+    padding: 25px;
+    position: relative;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    height: 100%;
+    color: white;
+}
+
+.review-card:hover {
+    background-color: rgb(172, 172, 172);
+    transform: translateY(-5px);
+}
+
+.footer {
+    background: #444444;
+}
+
+.footer .social-icon {
+    font-size: 2rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer .social-icon:hover {
+    color: #ffc107;
+    transform: scale(1.2);
+}

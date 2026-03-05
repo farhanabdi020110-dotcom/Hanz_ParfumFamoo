@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk - Hanz Parfum</title>
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    
+    /* ===== NAVBAR ===== */
+    .btn-red {
+      background-color: #8b0000;
+      color: white;
+    }
+    .btn-red:hover {
+      background-color: #5c0000;
+      color: white;
+    }
+
+    /* ===== PRODUK BANNER ===== */
+    .produk-banner {
+      height: 50vh;
+      background: linear-gradient(
+          rgba(0, 0, 0, 0.7),
+          rgba(0, 0, 0, 0.7)
+        ),
+        url("https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=1200&q=60")
+        center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 56px; /* offset navbar fixed-top */
+    }
+
+    /* ===== SIDEBAR KATEGORI ===== */
+    .sidebar-kategori {
+      min-width: 180px;
+    }
+
+    .sidebar-kategori .list-group-item {
+      cursor: pointer;
+      font-size: 0.92rem;
+    }
+
+    .sidebar-kategori .list-group-item.active {
+      background-color: #8b0000;
+      border-color: #8b0000;
+      color: white;
+      font-weight: 600;
+    }
+
+    .sidebar-kategori .list-group-item:hover:not(.active) {
+      background-color: #f8e8e8;
+      color: #8b0000;
+    }
+
+    /* ===== CARD PRODUK ===== */
+    .produk-card img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .produk-card .card-title {
+      color: #8b0000;
+      font-weight: 600;
+    }
+
+    .produk-card .harga {
+      color: #8b0000;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .produk-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .produk-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(139, 0, 0, 0.2) !important;
+    }
+    
+.subscribe-section {
+  background: #4a4a4a;
+  padding: 80px 20px;
+  color: white;
+}
+
+.social-icons {
+  margin: 40px 0;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 15px;
+  background: white;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-icons i {
+  font-size: 28px;
+  color: #4a4a4a;
+}
+
+.social-icons a:hover {
+  background: #c40000;
+}
+
+.social-icons a:hover i {
+  color: white;
+}
+
+/* Subscribe Form */
+.subscribe-form {
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: auto;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px 0 0 10px;
+}
+
+.subscribe-form button {
+  background: #c40000;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 0 10px 10px 0;
+}
+
+    /* ===== FOOTER ===== */
+    footer a:hover {
+      color: #f4b400 !important;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Hanz Parfum</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="produk.html">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#footer">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== PRODUK BANNER ===== -->
+<div class="produk-banner">
+  <div class="text-center text-white">
+    <h1 class="display-5 fw-bold mb-2">Semua Produk</h1>
+    <p class="lead mb-0 opacity-75">Temukan parfum & madu terbaik untukmu</p>
+    <div class="mx-auto mt-3" style="width:60px; height:2px; background:#8b0000;"></div>
+  </div>
+</div>
+
+<!-- ===== MAIN: KATEGORI + KATALOG ===== -->
+<div class="container py-5">
+  <div class="d-flex gap-4 align-items-start flex-column flex-md-row">
+
+    <!-- SIDEBAR KATEGORI -->
+    <aside class="sidebar-kategori">
+      <h6 class="fw-bold mb-3 text-uppercase" style="letter-spacing:.08em;">Kategori</h6>
+      <div class="list-group">
+        <a href="#" class="list-group-item list-group-item-action active">Semua Produk</a>
+        <a href="#" class="list-group-item list-group-item-action">Parfum Cowok</a>
+        <a href="#" class="list-group-item list-group-item-action">Parfum Cewek</a>
+        <a href="#" class="list-group-item list-group-item-action">Pure Honey</a>
+        <a href="#" class="list-group-item list-group-item-action">Raw Nectar Honey</a>
+      </div>
+    </aside>
+
+    <!-- KATALOG PRODUK -->
+    <div class="flex-grow-1">
+      <h5 class="fw-bold mb-4 pb-2 border-bottom text-end" style="letter-spacing:.04em;">Semua Produk</h5>
+
+      <div class="row g-3">
+
+        <!-- Card 1 -->
+        <div class="col-6 col-md-4">
+          <div class="card h-100 shadow-sm produk-card">
+            <img src="Noir.png" class="card-img-top" alt="Parfum Cowok">
+            <div class="card-body">
+              <h6 class="card-title">Noir</h6>
+              <p class="card-text small text-muted">Aroma maskulin, segar dan tahan lama untuk aktivitas sehari-hari.</p>
+              <span class="harga d-block mb-2">Rp 35.000</span>
+              <a href="#" class="btn btn-red btn-sm w-100">Tambahkan &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-6 col-md-4">
+          <div class="card h-100 shadow-sm produk-card">
+            <img src="Edge.png" class="card-img-top" alt="Parfum Cewek">
+            <div class="card-body">
+              <h6 class="card-title">Edge</h6>
+              <p class="card-text small text-muted">Aroma citrus yang harum, maskulin, dan tahan lama.</p>
+              <span class="harga d-block mb-2">Rp 35.000</span>
+              <a href="#" class="btn btn-red btn-sm w-100">Tambahkan &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-6 col-md-4">
+          <div class="card h-100 shadow-sm produk-card">
+            <img src="Bloome.png" class="card-img-top" alt="Parfum Noir">
+            <div class="card-body">
+              <h6 class="card-title">Bloome</h6>
+              <p class="card-text small text-muted">Cocok untuk  wanita, aroma vanilla dan bunga yang memikat dan tahan lama.</p>
+              <span class="harga d-block mb-2">Rp 35.000</span>
+              <a href="#" class="btn btn-red btn-sm w-100">Tambahkan &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-6 col-md-4">
+          <div class="card h-100 shadow-sm produk-card">
+            <img src="dreams.png" class="card-img-top" alt="Pure Honey">
+            <div class="card-body">
+              <h6 class="card-title">Dreams</h6>
+              <p class="card-text small text-muted">Aroma gabungan bunga melati dam mawar yang menyatu, membuatnya menjadi harum dan spesial.</p>
+              <span class="harga d-block mb-2">Rp 35.000</span>
+              <a href="#" class="btn btn-red btn-sm w-100">Tambahkan &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-6 col-md-4">
+          <div class="card h-100 shadow-sm produk-card">
+            <img src="Famoo Pure Honey Raw.png" class="card-img-top" alt="Raw Nectar Honey">
+            <div class="card-body">
+              <h6 class="card-title">Raw Pure Honey</h6>
+              <p class="card-text small text-muted">Madu murni alami berkualitas tinggi, Rasanya manis dan tentu menyehatkan.</p>
+              <span class="harga d-block mb-2">Rp 45.000</span>
+              <a href="#" class="btn btn-red btn-sm w-100">Tambahkan &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-6 col-md-4">
+          <div class="card h-100 shadow-sm produk-card">
+            <img src="Famoo Pure Honey Nectar.png" class="card-img-top" alt="Parfum Premium">
+            <div class="card-body">
+              <h6 class="card-title">Raw Nectar Honey</h6>
+              <p class="card-text small text-muted">Madu nektar mentah kaya antioksidan dan nutrisi alami.</p>
+              <span class="harga d-block mb-2">Rp 85.000</span>
+              <a href="#" class="btn btn-red btn-sm w-100">Tambahkan &rsaquo;</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- end row -->
+
+<!-- Section Suscribe -->
+<section class="subscribe-section text-center">
+  <h2>Temui Kami</h2>
+
+  <div class="social-icons">
+    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-instagram"></i></a>
+    <a href="#"><i class="bi bi-twitter-x"></i></a>
+    <a href="#"><i class="bi bi-youtube"></i></a>
+  </div>
+
+  <h2 class="mt-5">Subscribe</h2>
+  <p>Dapatkan update terbaru dari kami</p>
+
+  <div class="subscribe-form">
+    <input type="email" placeholder="Ketikan Email">
+    <button>Subscribe</button>
+  </div>
+</section>
+
+      <!-- PAGINATION -->
+      <nav class="mt-5">
+        <ul class="pagination justify-content-center">
+          <li class="page-item disabled">
+            <a class="page-link" href="#">&laquo;</a>
+          </li>
+          <li class="page-item active">
+            <a class="page-link" href="#" style="background:#8b0000; border-color:#8b0000;">1</a>
+          </li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+          <li class="page-item">
+            <a class="page-link" href="#">&raquo;</a>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+    <!-- end catalog area -->
+
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-dark text-light py-5" id="footer">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="fw-bold mb-3">HANZ PARFUM</h5>
+        <p class="text-light small">Temukan Aroma yang cocok untukmu.</p>
+      </div>
+      <div class="col-md-4 mb-3 mb-md-0">
+        <h5 class="fw-bold mb-3">Navigasi</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Beranda</a></li>
+          <li><a href="produk.html" class="text-light text-decoration-none">Produk</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Promo</a></li>
+          <li><a href="index.html#pesan" class="text-light text-decoration-none">Reservasi</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="fw-bold mb-3">Kontak</h5>
+        <ul class="list-unstyled text-light small">
+          <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl. Benteng Pancasila No. 567, Mojokerto</li>
+          <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 858 0827 4036</li>
+          <li class="mb-1"><i class="bi bi-envelope-fill me-2"></i>hanzparfum@email.com</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="border-secondary mt-4">
+    <p class="text-center text-secondary small mb-0">© 2026 Hanz Parfum. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
